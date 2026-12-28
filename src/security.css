@@ -1,0 +1,177 @@
+.role-page {
+  max-width: 1080px;
+  margin: auto;
+  gap: 22px;
+}
+.role-top h2 {
+  margin-bottom: 5px;
+  font-size: 22px;
+}
+.role-top ion-button {
+  flex: none;
+}
+.tools,
+.actions,
+.people,
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tools {
+  justify-content: space-between;
+  padding: 20px 24px;
+}
+.tools ion-searchbar {
+  --box-shadow: none;
+  --border-radius: 10px;
+  --background: var(--canvas);
+  max-width: 370px;
+  padding: 0;
+}
+.tools ion-select {
+  min-height: 43px;
+  width: 145px;
+  flex: none;
+  --border-color: var(--line);
+}
+.role-row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(180px, 2fr) 1fr 0.9fr 1fr 90px;
+  gap: 12px;
+  padding: 13px 24px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.caption {
+  background: var(--soft);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sub);
+}
+.caption span:last-child {
+  text-align: right;
+}
+.identity {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  gap: 13px;
+}
+.identity small {
+  display: none;
+}
+.identity .symbol {
+  color: var(--warm);
+  background: var(--active);
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  font-size: 18px;
+}
+.people ion-icon {
+  font-size: 17px;
+  color: var(--sub);
+}
+.rights,
+.people {
+  color: var(--nav);
+  font-size: 13px;
+}
+.kind {
+  padding: 5px 10px;
+  border-radius: 18px;
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--nav);
+  background: var(--canvas);
+}
+.custom,
+.identity .custom {
+  background: #e1f7f0;
+  color: #126849;
+}
+.actions {
+  justify-content: flex-end;
+}
+.record .actions {
+  gap: 3px;
+}
+.record ion-button {
+  width: 38px;
+  height: 38px;
+  --padding-start: 0;
+  --padding-end: 0;
+  --color: var(--nav);
+}
+.record ion-button.delete {
+  --color: #cd4646;
+}
+.record ion-button[disabled] {
+  --color: var(--sub);
+  opacity: 0.24;
+}
+.record ion-icon[slot="icon-only"] {
+  font-size: 17px;
+}
+ion-modal.role-dialog {
+  --height: auto;
+  --width: min(460px, 94vw);
+  --max-height: 90dvh;
+  --background: var(--surface);
+}
+.role-form {
+  padding: 20px 24px 24px;
+  max-height: 89dvh;
+  overflow: auto;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.grants {
+  display: grid;
+}
+.grants ion-toggle {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 780px) {
+  .role-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 16px;
+  }
+  .role-row > :nth-child(n + 2):nth-child(-n + 4),
+  .caption {
+    display: none;
+  }
+  .identity small {
+    display: block;
+    font-size: 11px;
+  }
+  .identity {
+    gap: 9px;
+  }
+  .tools {
+    padding: 15px;
+  }
+  .tools ion-select {
+    width: 115px;
+  }
+  .role-top h2 {
+    font-size: 18px;
+  }
+  .role-top ion-note {
+    font-size: 12px;
+  }
+  .role-top ion-button {
+    --padding-start: 12px;
+    --padding-end: 12px;
+  }
+  .record .actions {
+    flex: none;
+  }
+  .role-form {
+    padding: 16px;
+  }
+}
